@@ -17,6 +17,7 @@ Libs\LibFreeUI-1.0\LibFreeUI-1.0.lua
 
 Packs.lua
 Core.lua
+Layout.lua
 Preview.lua
 UI.lua
 Minimap.lua
