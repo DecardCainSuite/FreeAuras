@@ -1,3 +1,9 @@
+## Free Auras 1.2.1
+
+- **Every pack runs only on its class**: the auras check your class themselves (the class load setting was not always applied, so a Rogue pack also ran on a Warrior).
+- **Class columns, in combat**: a buff you have (Battle Shout…) is no longer shown missing in combat when the game hides it; the last reading is kept while it runs.
+- Packs updated: Rogue 1.1.5, Shaman 1.0.11, Rogue and Shaman columns 1.0.4, the seven other classes 1.0.3 (Update in Free Auras).
+
 ## Free Auras 1.2.0
 
 - **Seven new class packs** (new), one aura each: a column under your character, built on one shared engine, with a Demo mode that plays a fake fight:
