@@ -3,11 +3,12 @@
 - **Every pack runs only on its class**: the auras check your class themselves (the class load setting was not always applied, so a Rogue pack also ran on a Warrior).
 - **Your buffs, in combat** (Battle Shout, Lightning Shield, Death Wish, Barkskin, Sweeping Strikes...): shown by ForeverAuras' native aura slot, filled by the game itself, as in the Shaman pack: the real time left, in combat too, and a buff cast again (by you or by someone else) starts again at once. The Battle Shout / shield bar empties as the buff runs out (driven by the game) and turns red only when the buff is really missing.
 - **Your debuffs on the target, in combat** (Rend, Hamstring, Demoralizing Shout, stuns, stings...): the same native slot on the icon, following your target.
+- **Timer lines, in combat** (Rake, Rip, Serpent Sting, Shadow Word: Pain, Corruption, Slice and Dice, Rupture, Flame Shock...): each line is drained by the game itself over the effect's own duration, with its time written at the end of the line; a refresh starts it again at once. Sunder Armor and Lacerate: their time left is written by the game too.
 - **Overpower, Revenge, Execute, Counterattack...** light up from the game's glow events too, which stay readable in combat.
 - **The column grows upward** from its place (above the cast bar) as you learn spells: it no longer runs onto the cast bar and the swing timers.
 - **Free UI layout**: the class column (one-column packs) moves to the place the Free UI layout keeps for it, above the cast bar.
 - **Windows**: the Free Auras window closes when a fight starts and opens again after it.
-- Packs updated: Rogue 1.1.5, Shaman 1.0.11, Rogue and Shaman columns 1.0.10, the seven other classes 1.0.9 (Update in Free Auras).
+- Packs updated: Rogue 1.1.5, Shaman 1.0.11, Rogue and Shaman columns 1.0.11, the seven other classes 1.0.10 (Update in Free Auras).
 
 ## Free Auras 1.2.0
 
