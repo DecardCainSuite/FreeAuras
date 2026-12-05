@@ -1,7 +1,7 @@
 <p align="center"><img src="curseforge/images/FreeAuras-logo-400.png" width="120" alt="Free Auras logo"></p>
 <h1 align="center">Free Auras</h1>
 <p align="center">Ready-made ForeverAuras packs for every class, installed in one click, with a live preview of each pack whatever your class.</p>
-<p align="center"><a href="https://www.curseforge.com/wow/addons/free-auras"><b>Download on CurseForge</b></a> · version <b>1.2.0</b> · WoW Forever (1.60.1) · <code>/fauras</code></p>
+<p align="center"><a href="https://www.curseforge.com/wow/addons/free-auras"><b>Download on CurseForge</b></a> · version <b>1.2.1</b> · WoW Forever (1.60.1) · <code>/fauras</code></p>
 
 ![Free Auras](curseforge/images/freeauras_1.png)
 
