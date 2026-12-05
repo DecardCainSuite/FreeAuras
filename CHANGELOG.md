@@ -7,7 +7,7 @@
 - **The column grows upward** from its place (above the cast bar) as you learn spells: it no longer runs onto the cast bar and the swing timers.
 - **Free UI layout**: the class column (one-column packs) moves to the place the Free UI layout keeps for it, above the cast bar.
 - **Windows**: the Free Auras window closes when a fight starts and opens again after it.
-- Packs updated: Rogue 1.1.5, Shaman 1.0.11, Rogue and Shaman columns 1.0.9, the seven other classes 1.0.8 (Update in Free Auras).
+- Packs updated: Rogue 1.1.5, Shaman 1.0.11, Rogue and Shaman columns 1.0.10, the seven other classes 1.0.9 (Update in Free Auras).
 
 ## Free Auras 1.2.0
 
