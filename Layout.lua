@@ -20,12 +20,17 @@ function ns.PlaceColumns(e)
     if not e or (InCombatLockdown and InCombatLockdown()) then return 0 end
     local engine = ns.Engine()
     if not (engine and engine.GetData and engine.Add) then return 0 end
-    local x, y = ns.EntryCentre(e, UIParent:GetWidth(), UIParent:GetHeight())
+    local W, H = UIParent:GetWidth(), UIParent:GetHeight()
+    local x = ns.EntryCentre(e, W, H)
     local n = 0
     for _, pack in ipairs(ns.packs or {}) do
         local d = COLUMN_PACK[pack.key] and ns.Installed(pack)
         local data = d and d.id and engine.GetData(d.id)
         if data and (data.anchorFrameType == nil or data.anchorFrameType == "SCREEN") then
+            -- 1.2.1: the column grows upward from the bottom of its aura: that bottom sits on the bottom of the place
+            local kid = data.controlledChildren and data.controlledChildren[1] and engine.GetData(data.controlledChildren[1])
+            local h = (kid and tonumber(kid.height)) or e.h
+            local y = math.floor(-H / 2 + (e.y or 0) + h / 2 + 0.5)
             data.selfPoint, data.anchorPoint, data.xOffset, data.yOffset = "CENTER", "CENTER", x, y
             if pcall(engine.Add, data) then n = n + 1 end
         end

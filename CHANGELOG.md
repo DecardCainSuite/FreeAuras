@@ -1,10 +1,11 @@
 ## Free Auras 1.2.1
 
 - **Every pack runs only on its class**: the auras check your class themselves (the class load setting was not always applied, so a Rogue pack also ran on a Warrior).
-- **Class columns, in combat**: a buff you have (Battle Shout…) is now read among your buffs when the game's direct answer is empty, so a buff cast again, by you or by someone else, shows its real time. When the game hides it, the bar turns grey with a "?" (unknown) instead of red (missing).
+- **Your buffs, in combat** (Battle Shout, Lightning Shield, Death Wish, Barkskin, Sweeping Strikes...): shown by ForeverAuras' native aura slot, filled by the game itself, as in the Shaman pack: the real time left, in combat too, and a buff cast again (by you or by someone else) starts again at once. The Battle Shout / shield bar turns red only when the buff is really missing.
+- **The column grows upward** from its place (above the cast bar) as you learn spells: it no longer runs onto the cast bar and the swing timers.
 - **Free UI layout**: the class column (one-column packs) moves to the place the Free UI layout keeps for it, above the cast bar.
 - **Windows**: the Free Auras window closes when a fight starts and opens again after it.
-- Packs updated: Rogue 1.1.5, Shaman 1.0.11, Rogue and Shaman columns 1.0.5, the seven other classes 1.0.4 (Update in Free Auras).
+- Packs updated: Rogue 1.1.5, Shaman 1.0.11, Rogue and Shaman columns 1.0.6, the seven other classes 1.0.5 (Update in Free Auras).
 
 ## Free Auras 1.2.0
 
