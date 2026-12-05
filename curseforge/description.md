@@ -36,14 +36,15 @@ One aura per pack, a column under your character, with a **Demo** mode that play
 
 - **Warrior**: stances to click, Sunder Armor as strokes, rage showing what a queued Heroic Strike or Cleave will take, swing timers, Overpower, Revenge and Execute lighting up, Battle Shout.
 - **Paladin**: your seal in a medallion with your Judgement on the target, mana with the 5-second rule, swing, auras to click.
-- **Hunter**: Auto Shot as a bow drawn tight, red where a cast would clip it; range with the dead zone, stings and Hunter's Mark on one time scale, pet, aspects to click, ammo.
+- **Hunter**: Auto Shot as a bow drawn tight, red where a cast would clip it; range with the dead zone, stings and Hunter's Mark as lines that drain as they run out, pet, aspects to click, ammo.
 - **Mage**: Forever's arcane charges as runes, mana with the 5-second rule, procs lighting their spell, range.
 - **Priest**: Power Word: Shield as a bubble that cracks, Weakened Soul, your damage over time, who has your Shield and your Renew, range.
-- **Warlock**: damage over time as burning fuses on one time scale, soul shards, Healthstone and Soulstone, range.
+- **Warlock**: damage over time as burning fuses that burn down, soul shards, Healthstone and Soulstone, range.
 - **Druid**: forms to click, a column that follows your form (combo points or Lacerate as strokes, mana leaves for the shifts you can still afford).
-- **Rogue column** and **Shaman column**: combo points or Maelstrom Weapon as strokes, energy or mana, swing, buffs, bleeds and shocks on one time scale.
+- **Rogue column** and **Shaman column**: combo points or Maelstrom Weapon as strokes, energy or mana, swing, buffs, bleeds and shocks as lines that drain as they run out.
 - **Range** for the ranged classes: distance to your target, red out of range of your main spell, icons turning red when out of range.
-- **In combat**, when the game hides numbers from addons, the packs only hand them to the game and follow your own casts.
+- **In combat**, when the game hides numbers from addons, your buffs (Battle Shout, shields, Death Wish, Barkskin…) and your effects on the target (DoTs, stings, Sunder Armor…) are shown by ForeverAuras' native aura slots, filled by the game itself: the real time left, the bars and lines drain, and a refresh (yours or another player's) starts them again at once.
+- **Each pack runs only on its class**, and the column grows upward from its place above the cast bar as you learn spells.
 
 ## Preview
 
