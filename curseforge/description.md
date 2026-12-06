@@ -43,7 +43,7 @@ One aura per pack, a column under your character, with a **Demo** mode that play
 - **Druid**: forms to click, a column that follows your form (combo points or Lacerate as strokes, mana leaves for the shifts you can still afford).
 - **Rogue column** and **Shaman column**: combo points or Maelstrom Weapon as strokes, energy or mana, swing, buffs, bleeds and shocks as lines that drain as they run out.
 - **Range** for the ranged classes: distance to your target, red out of range of your main spell, icons turning red when out of range.
-- **In combat**, when the game hides numbers from addons, your buffs (Battle Shout, shields, Death Wish, Barkskin…) and your effects on the target (DoTs, stings, Sunder Armor…) are shown by ForeverAuras' native aura slots, filled by the game itself: the real time left, the bars and lines drain, and a refresh (yours or another player's) starts them again at once.
+- **In combat**, when the game hides numbers from addons, your buffs (Battle Shout, shields, Death Wish, Barkskin…) and your effects on the target (DoTs, stings, Sunder Armor…) are shown by ForeverAuras' native aura slots, filled by the game itself: the real time left, the bars and lines drain, and a refresh (yours or another player's) starts them again at once. The same goes for the paladin's seal, Judgement and Seal echo rings, the procs lighting the sides of the column and the spells, and the active aura, aspect or form you clicked.
 - **Each pack runs only on its class**, and the column grows upward from its place above the cast bar as you learn spells.
 
 ## Preview
