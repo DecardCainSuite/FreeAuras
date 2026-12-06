@@ -1,3 +1,12 @@
+## Free Auras 1.2.2
+
+- **Packs follow your auras in combat** (all class columns, Rogue and Shaman columns included): what the game hides from addon code in a fight is now drawn by the game's own aura slots, as the Warrior and Shaman packs already do for buffs:
+  - **Paladin**: the seal (its icon and gold ring), your Judgement on the target (pink ring) and Seal echo now keep updating in combat.
+  - **Procs on the sides** (blades, crescents, wisps, leaves...) light up in combat.
+  - **Spells lit by a proc** get a gold border in combat.
+  - **Auras, aspects and other buffs to click**: the active one stays outlined in combat.
+- Packs: classes 1.0.11, Rogue and Shaman columns 1.0.12 (Update in /fauras).
+
 ## Free Auras 1.2.1
 
 - **Every pack runs only on its class**: the auras check your class themselves (the class load setting was not always applied, so a Rogue pack also ran on a Warrior).
