@@ -38,11 +38,22 @@ function ns.PlaceColumns(e)
     return n
 end
 
+-- PlaceColumns does nothing in a fight. A layout applied during one (login, reload, a layout change)
+-- is placed again when the fight ends, so the columns never stay where they were.
+local lastLayout
 local f = CreateFrame("Frame")
 f:RegisterEvent("PLAYER_LOGIN")
-f:SetScript("OnEvent", function()
+f:RegisterEvent("PLAYER_REGEN_ENABLED")
+f:SetScript("OnEvent", function(_, event)
+    if event == "PLAYER_REGEN_ENABLED" then
+        if lastLayout then ns.PlaceColumns(lastLayout["FA:column"]) end
+        return
+    end
     local LFL = LibStub and LibStub("LibFreeLayout-1.0", true)
     if LFL and LFL.RegisterApplier then
-        LFL:RegisterApplier(ADDON, function(layout) ns.PlaceColumns(layout["FA:column"]) end)
+        LFL:RegisterApplier(ADDON, function(layout)
+            lastLayout = layout
+            ns.PlaceColumns(layout["FA:column"])
+        end)
     end
 end)
