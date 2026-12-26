@@ -1,3 +1,7 @@
+## Free Auras 1.3.1
+
+- **Narrower options**: rows, tabs and the side list are tighter, so the options fit in a much smaller Free Hub window.
+
 ## Free Auras 1.3.0
 
 - **Columns after a fight**: a pack layout applied during a fight (login, reload, layout change) is placed as soon as the fight ends.
