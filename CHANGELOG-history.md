@@ -2,6 +2,10 @@
 
 Newest first. Each release's notes come from `CHANGELOG.md` at the time it was published.
 
+## Free Auras 1.3.1
+
+- **Narrower options**: rows, tabs and the side list are tighter, so the options fit in a much smaller Free Hub window.
+
 ## Free Auras 1.2.2
 
 - **Packs follow your auras in combat** (all class columns, Rogue and Shaman columns included): what the game hides from addon code in a fight is now drawn by the game's own aura slots, as the Warrior and Shaman packs already do for buffs:
