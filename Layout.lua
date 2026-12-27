@@ -1,7 +1,7 @@
 -- Free Auras - Free UI layout (1.2.1): the class column of the installed pack goes to the place the Free UI layout
 -- keeps for it ("FA:column": above the cast bar, under the character), so it no longer sits on the cast bar and the
--- swing timers. Only the one-column packs (the classes, the Rogue and Shaman columns); the Rogue (six auras) and the
--- Shaman storm keep their own places. The group's position is changed through ForeverAuras (out of combat).
+-- swing timers. Only the one-column packs (the classes, the Rogue and Shaman columns); the Shaman storm keeps its own
+-- place. 1.4.0: the Rogue pack (six auras) goes to its own place too ("FA:rogue"). The group's position is changed through ForeverAuras (out of combat).
 
 local ADDON, ns = ...
 local COLUMN_PACK = { warrior = true, paladin = true, hunter = true, mage = true, priest = true, warlock = true, druid = true,
@@ -38,6 +38,33 @@ function ns.PlaceColumns(e)
     return n
 end
 
+-- 1.4.0: the Rogue pack: the group is moved so that the bottom of its lowest aura in use sits on the bottom of the
+-- place. The Slice and Dice bolt is left out: it only shows with another display style, under the pack.
+local BOLT = "FAuRogBlt01"
+function ns.PlaceRogue(e)
+    if not e or (InCombatLockdown and InCombatLockdown()) then return 0 end
+    local engine = ns.Engine()
+    if not (engine and engine.GetData and engine.Add) then return 0 end
+    local pack
+    for _, p in ipairs(ns.packs or {}) do if p.key == "rogue" then pack = p end end
+    local d = pack and ns.Installed(pack)
+    local data = d and d.id and engine.GetData(d.id)
+    if not data or not (data.anchorFrameType == nil or data.anchorFrameType == "SCREEN") then return 0 end
+    local low
+    for _, id in ipairs(data.controlledChildren or {}) do
+        local kid = engine.GetData(id)
+        if kid and kid.uid ~= BOLT then
+            local b = (tonumber(kid.yOffset) or 0) - (tonumber(kid.height) or 0) / 2
+            if not low or b < low then low = b end
+        end
+    end
+    if not low then return 0 end
+    local W, H = UIParent:GetWidth(), UIParent:GetHeight()
+    data.selfPoint, data.anchorPoint = "CENTER", "CENTER"
+    data.xOffset, data.yOffset = ns.EntryCentre(e, W, H), -H / 2 + (e.y or 0) - low
+    return pcall(engine.Add, data) and 1 or 0
+end
+
 -- PlaceColumns does nothing in a fight. A layout applied during one (login, reload, a layout change)
 -- is placed again when the fight ends, so the columns never stay where they were.
 local lastLayout
@@ -46,7 +73,7 @@ f:RegisterEvent("PLAYER_LOGIN")
 f:RegisterEvent("PLAYER_REGEN_ENABLED")
 f:SetScript("OnEvent", function(_, event)
     if event == "PLAYER_REGEN_ENABLED" then
-        if lastLayout then ns.PlaceColumns(lastLayout["FA:column"]) end
+        if lastLayout then ns.PlaceColumns(lastLayout["FA:column"]); ns.PlaceRogue(lastLayout["FA:rogue"]) end
         return
     end
     local LFL = LibStub and LibStub("LibFreeLayout-1.0", true)
@@ -54,6 +81,7 @@ f:SetScript("OnEvent", function(_, event)
         LFL:RegisterApplier(ADDON, function(layout)
             lastLayout = layout
             ns.PlaceColumns(layout["FA:column"])
+            ns.PlaceRogue(layout["FA:rogue"])
         end)
     end
 end)
