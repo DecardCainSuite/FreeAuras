@@ -2,6 +2,7 @@
 
 - **Free UI layout**: the Rogue pack goes to the place the layout keeps for it, between the swing bars and the cast bar.
 - Free UI can open the import of your class pack from its window.
+- **Drop-down lists in Free Hub**: clicking a line of an open list works again.
 
 ## Free Auras 1.3.1
 
