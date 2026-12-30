@@ -21,6 +21,8 @@ local function Decode(pack)
     return t
 end
 
+ns.DecodePack = Decode   -- also read by Layout.lua (the pack's own place)
+
 local function Copy(v)
     if type(v) ~= "table" then return v end
     local o = {}

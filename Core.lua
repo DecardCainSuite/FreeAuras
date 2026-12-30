@@ -54,6 +54,7 @@ function ns.Install(pack)
         return false
     end
     if db then db.notified = db.notified or {}; db.notified[pack.key] = pack.vnum end
+    if ns.WatchImport then ns.WatchImport() end   -- the group goes back to its layout place after the import
     return true
 end
 
