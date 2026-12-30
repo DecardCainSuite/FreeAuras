@@ -2,6 +2,12 @@
 
 Newest first. Each release's notes come from `CHANGELOG.md` at the time it was published.
 
+## Free Auras 1.4.0
+
+- **Free UI layout**: the Rogue pack goes to the place the layout keeps for it, between the swing bars and the cast bar. Every pack keeps its layout place after a reload, a pack update and a change of interface scale or resolution; a pack you move yourself stays where you put it.
+- Free UI can open the import of your class pack from its window.
+- **Drop-down lists in Free Hub**: clicking a line of an open list works again.
+
 ## Free Auras 1.3.1
 
 - **Narrower options**: rows, tabs and the side list are tighter, so the options fit in a much smaller Free Hub window.
