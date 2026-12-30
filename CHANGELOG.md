@@ -1,3 +1,8 @@
+## Free Auras 1.4.0
+
+- **Free UI layout**: the Rogue pack goes to the place the layout keeps for it, between the swing bars and the cast bar.
+- Free UI can open the import of your class pack from its window.
+
 ## Free Auras 1.3.1
 
 - **Narrower options**: rows, tabs and the side list are tighter, so the options fit in a much smaller Free Hub window.

@@ -132,4 +132,26 @@ function ns.PackKeys()
     for _, p in ipairs(ns.packs) do t[#t + 1] = p.key end
     return table.concat(t, ", ")
 end
+-- 1.4.0: for Free UI's window. ClassPack(class) -> the installed pack of the class, else its first one; installed or not.
+-- pack = { key, title, class, classTitle, combo } (combo = the pack draws the combo points)
+local COMBO = { rogue = true, roguecol = true, druid = true }
+FreeAurasAPI = FreeAurasAPI or {}
+function FreeAurasAPI.Ready() return ns.Engine() ~= nil end
+function FreeAurasAPI.ClassPack(class)
+    local first, found
+    for _, p in ipairs(ns.packs) do
+        if p.class == class then
+            first = first or p
+            if not found and ns.Installed(p) then found = p end
+        end
+    end
+    local p = found or first
+    if not p then return nil, false end
+    return { key = p.key, title = p.title, class = p.class, classTitle = first.title, combo = COMBO[p.key] or false }, found ~= nil
+end
+function FreeAurasAPI.Install(key)
+    for _, p in ipairs(ns.packs) do if p.key == key then return ns.Install(p) end end
+    return false
+end
+
 function FreeAuras_Toggle() if ns.Toggle then ns.Toggle() end end
