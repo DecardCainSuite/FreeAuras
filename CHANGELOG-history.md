@@ -2,6 +2,10 @@
 
 Newest first. Each release's notes come from `CHANGELOG.md` at the time it was published.
 
+## Free Auras 1.4.1
+
+- **New icon**: the whole Free suite has new icons, one object per addon in the same colours, easier to tell apart in the AddOns list and in Free Hub.
+
 ## Free Auras 1.4.0
 
 - **Free UI layout**: the Rogue pack goes to the place the layout keeps for it, between the swing bars and the cast bar. Every pack keeps its layout place after a reload, a pack update and a change of interface scale or resolution; a pack you move yourself stays where you put it.
