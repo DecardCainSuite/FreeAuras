@@ -21,61 +21,67 @@
 
 # Free Auras
 
-Aura packs for **ForeverAuras**, ready to use. Pick a pack, click **Install**, check it in ForeverAuras' import window, done. The pictures the packs use come with the addon.
+![The rogue pack: poisons, combo marks, energy, buffs and cooldowns](https://raw.githubusercontent.com/DecardCainSuite/FreeAuras/main/curseforge/page/rogue.webp)
 
-## Installing and updating
+Ready-made aura packs for ForeverAuras, one for every class. This is the rogue one.
 
-- `/fauras` (or the Free Hub button) opens the packs window: a tile per class, your class first.
-- **Install** opens ForeverAuras' own import window: you see what comes in and click Import. Nothing is installed behind your back.
-- When a pack gets better, the addon tells you once at login and the button becomes **Update**: ForeverAuras' update window lets you keep your own positions and settings.
-- Every aura has its settings in ForeverAuras, **Custom Options** tab.
+## Combo points, drawn by hand
 
-## Class packs
+Each combo point is a pencil stroke, and the fifth one crosses the other four.
 
-One aura per pack, a column under your character, with a **Demo** mode that plays a fake fight:
+![Combo points being written one stroke at a time, never the same twice](https://raw.githubusercontent.com/DecardCainSuite/FreeAuras/main/curseforge/page/tally.gif)
 
-- **Warrior**: stances to click, Sunder Armor as strokes, rage showing what a queued Heroic Strike or Cleave will take, swing timers, Overpower, Revenge and Execute lighting up, Battle Shout.
-- **Paladin**: your seal in a medallion with your Judgement on the target, mana with the 5-second rule, swing, auras to click.
-- **Hunter**: Auto Shot as a bow drawn tight, red where a cast would clip it; range with the dead zone, stings and Hunter's Mark as lines that drain as they run out, pet, aspects to click, ammo.
-- **Mage**: Forever's arcane charges as runes, mana with the 5-second rule, procs lighting their spell, range.
-- **Priest**: Power Word: Shield as a bubble that cracks, Weakened Soul, your damage over time, who has your Shield and your Renew, range.
-- **Warlock**: damage over time as burning fuses that burn down, soul shards, Healthstone and Soulstone, range.
-- **Druid**: forms to click, a column that follows your form (combo points or Lacerate as strokes, mana leaves for the shifts you can still afford).
-- **Rogue column** and **Shaman column**: combo points or Maelstrom Weapon as strokes, energy or mana, swing, buffs, bleeds and shocks as lines that drain as they run out.
-- **Range** for the ranged classes: distance to your target, red out of range of your main spell, icons turning red when out of range.
-- **In combat**, when the game hides numbers from addons, your buffs (Battle Shout, shields, Death Wish, Barkskin…) and your effects on the target (DoTs, stings, Sunder Armor…) are shown by ForeverAuras' native aura slots, filled by the game itself: the real time left, the bars and lines drain, and a refresh (yours or another player's) starts them again at once. The same goes for the paladin's seal, Judgement and Seal echo rings, the procs lighting the sides of the column and the spells, and the active aura, aspect or form you clicked.
-- **Each pack runs only on its class**, and the column grows upward from its place above the cast bar as you learn spells.
+No two series look alike. Every time you start again from zero, the addon draws new ones: each mark takes one of 12 strokes, sometimes flipped, with its own angle, length, height and thickness. Even the last stroke can go up or down. You see the line being written, a bit slower at the end, like a real pencil.
 
-## Preview
+Change target and the marks of the new target are there at once. The options let you make them neater or messier, change the colours, or go for chalk or plain lines.
 
-Each pack card has a **Preview** button (or `/fauras preview <pack>`): the pack plays its Demo on your screen, whatever your class, without installing it. Drag its bar to move it, click it to close.
+## The rest of the rogue pack
 
-## Rogue pack
+Everything sits in one small block under your character:
 
-A compact column under your character, 200 pixels wide, everything lined up:
+- your weapons with their poison, time and charges
+- energy, with a mark where Shank will take you
+- buffs and bleeds on a single time scale, so you see what runs out first
+- cooldowns, which show their effect while it is running
 
-- **Combo points** as hand-drawn tally marks, a stroke at a time; the fifth one crosses the four others.
-- **Energy** with a **Shank** cursor: where Shank will take your energy (Flash of Steel included, read from the spell), red when it would overflow.
-- **Slice and Dice, Blade Flurry, Adrenaline Rush, and your Rupture and Garrote on the target, on one time scale**: the bars end at the same place when they end together, a gold line shows until when they all run. The scale is at least 15 seconds and stretches smoothly to the longest one.
-- On the Slice and Dice line, marks show where a cast **now** would end with your combo points, and with more points.
-- **Cooldowns in two rows**, always the full width: Shank and Riposte (lit after a parry), then your burst (Blade Flurry, Adrenaline Rush, trinkets, an offensive racial) with the wait until all of them are ready; below, Kick, Kidney Shot, Gouge, Blind, then Evasion, Sprint, Vanish and your racial.
-- **Effects on the icons**: while Kidney Shot, Gouge or Blind holds your target, or Evasion, Sprint, Vanish, Blade Flurry or Adrenaline Rush runs on you, the icon shows the time left with a draining line, then the cooldown.
-- **Trinkets**: left click uses one, right click (out of combat) lists the trinkets in your bags to put on.
-- **Weapons and poisons**: your two weapons side by side with their poison (charges, time left); a weapon without poison is simply greyed out. Left click lists the poisons in your bags and applies the one you pick; right click lists the weapons for that hand. **Both work in combat.**
-- Optional: Slice and Dice as a stylised lightning bolt.
-- Only the spells you know are shown: it works from level 1.
+There is a second rogue layout with swing timers, if you prefer that.
 
-## Shaman pack
+## The other classes
 
-One aura in the middle of the screen, for Enhancement:
+![Hunter, mage and warlock packs](https://raw.githubusercontent.com/DecardCainSuite/FreeAuras/main/curseforge/page/hunter-mage-warlock.webp)
 
-- **Stormstrike as a spirit wolf** in the colours of your weapon imbue (Windfury, Flametongue, Frostbrand, Rockbiter, or a spectral wolf without one), always in full colour. The lightning under it turns from grey to blue, left to right, while Stormstrike recharges, and flashes once when it is ready again (Improved Stormstrike resets included). The wolf follows an imbue cast in combat too.
-- **Lightning Shield or Water Shield**: one small orb per charge with little arcs of lightning, turning around the wolf or in a row (left, below, right); you choose which charge goes first.
-- **Maelstrom Weapon**: small clouds in an arc above the wolf (left, right, left, right), then the storm cloud in the middle at 5 stacks, with a storm around the wolf (both the storm and the burst at 5 can be turned off).
-- **In combat too**, when the game hides charges and stacks from addons: each orb and cloud is shown by a native aura slot that the game fills itself.
-- Sizes, distances, turning direction, cloud direction and a **Demo** mode (a fake fight) in the aura's Custom Options.
+![Druid, paladin and priest packs](https://raw.githubusercontent.com/DecardCainSuite/FreeAuras/main/curseforge/page/druid-paladin-priest.webp)
 
-## Requirements
+Warriors and shamans have theirs too, and shamans get two.
 
-- **ForeverAuras** (the aura addon of WoW Forever).
-- Keep Free Auras enabled while you use its packs: their pictures are in it.
+## Try one, then install it
+
+Type `/fauras` and pick a class. **Preview** plays the pack on your screen without installing anything, even if you don't have that class. Drag it around, click to close.
+
+![Picking a pack](https://raw.githubusercontent.com/DecardCainSuite/FreeAuras/main/curseforge/page/window.webp)
+
+**Install** opens ForeverAuras' own import window, so you can check what you get. When I update a pack the button says **Update**, and ForeverAuras lets you keep your own changes.
+
+You need [ForeverAuras](https://www.curseforge.com/wow/addons/foreverauras). Keep Free Auras enabled after installing a pack: the pictures are in it.
+
+## What's new
+
+**1.4.0**
+
+- Packs keep their place after a reload, an update or a change of resolution. If you move one yourself, it stays where you put it
+- The rogue pack has its own spot in the Free UI layout
+
+**1.2.2**
+
+- Procs, seals and active buffs keep updating during a fight
+
+---
+
+Found a bug, or something missing? Tell me in the comments or on [GitHub](https://github.com/DecardCainSuite/FreeAuras/issues).
+
+
+## Support my work
+
+I make these addons on my own and they are free. If they are useful to you and you want to help, thank you!
+
+[![Ko-fi](https://raw.githubusercontent.com/DecardCainSuite/FreeHub/main/curseforge/page/kofi.png)](https://ko-fi.com/decardcain)[![PayPal](https://raw.githubusercontent.com/DecardCainSuite/FreeHub/main/curseforge/page/paypal.png)](https://paypal.me/flocautank)
